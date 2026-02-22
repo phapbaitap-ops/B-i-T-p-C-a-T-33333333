@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<header>
+<div class="banner">
+<h1>Câu lạc bộ ngoại khóa Trường Kiến Văn</h1>
+</div>
+<div class="slogan">
+<div class="row">
+<div class="block_3"><h2>Năng động</h2><p>Hoạt động năng nổ và hiệu quả</p></div>
+<div class="block_3"><h2>Đam mê</h2><p>Cháy hết mình trong các cuộc chơi</p></div>
+<div class="block_3"><h2>Tỏa sáng</h2><p>Giành những giải thưởng cao nhất</p></div>
+</div>
+</div>
+</header>
+
+<table>
+<tr>
+<td class="cell_text">
+<h3>Học siêu - Chơi đỉnh</h3>
+<p>Các thành tích đạt được:</p>
+<ul>
+<li>10000000 HCV Bơi lội</li>
+<li>1905 HCV, 200000 HVB và 05 HCD võ thuật</li>
+<li>3000 giải ba môn Bóng đá nam</li>
+<li>9999 giải nhì Hội thi biểu diễn âm nhạc</li>
+<a href="https://youtube.com/shorts/3iw-oFdEICM?si=mocuDbKo4s9-Qrm0" class="link" target="_blank">Nhấn Vô Nhá</a>
+</ul>
+</td>
+<td class="cell_img"><img src="img/6.jpg" class="img"/></td>
+</tr>
+<tr>
+<td class="cell_img"><img src="img/2.jpg" class="img"/></td>
+<td class="cell_text">
+<h3>CLB Thể thao</h3>
+<ul>
+<li>Bóng đá</li>
+<li>Phi Phai Đồng Đội Em</li>
+<li>Bóng chuyền</li>
+<li>Bóng rổ</li>
+<li>Cầu lông</li>
+<li>Võ thuật</li>
+<li>Liên Quân Mobile Thắng Nhờ Top1Yorn</li>
+</ul>
+<a href="thethao.html">Chi tiết</a>
+</td>
+</tr>
+<tr>
+<td class="cell_text">
+<h3>CLB Nghệ thuật</h3>
+<ul>
+<li>Mĩ thuật</li>
+<li>Nhiếp ảnh</li>
+<li>Âm nhạc</li>
+<li>Khiêu vũ</li>
+<li>Nghệ Thuật Oneshot</li>
+<li>Nghệ Thuật Yorn Full Tank</li>
+</ul>
+<a href="nghethuat.html">Chi tiết</a
+</td>
+<td class="cell_img"><img src="img/7.jpg" class="img"></td>
+</tr>
+</table>
+<div id="videoContainer" style="width: 100%; display: flex; flex-direction: column; align-items: center; padding: 20px 0;">
+<div style="width: 60%;">
+<video id="myVideo" width="100%" height="auto">
+<source src="jjk.mp4" type="video/mp4">
+</video>
+</div>
+<div style="width: 60%; text-align: right; margin-top: 10px;">
+<a href="#" class="link">Chú Thuật Hồi Chiến (lấy Trên Ytb)-Nhấn Vào Màn Hình Để Chạy Video</a>
+</div>
+</div>
+<footer>
+<div class="row">
+<div style="width:60%">
+<p>Liên hệ:</p>
+<ul>
+<li>Điện thoại: 0349191500 (Số Fake Nhắn Tin Qua Zalo 5 Phút Rep)</li>
+<li>Website: <a href="index.html" class="link">CLB Ngoại khóa Trường Kiến Văn</a></li>
+<a href="Tài Liệu Free Cho 2k8.html">
+Tài liệu Free cho 2k8
+</a>
+</ul>
+</div>
+<div style="width:10%"></div>
+<div style="width:30%">
+<p>Xem chi tiết:</p>
+<ul>
+<li><a href="thethao.html" class="link">Trang web CLB Thể thao</a></li>
+<li><a href="nghethuat.html" class="link">Trang web CLB Nghệ thuật</a></li>
+<li><a href="https://youtu.be/HM9fq5pEKdU" class="link" target="_blank">Bất Ngờ Bấm Vào Đê</a></li>
+</div>
+</div>
+</footer>
+<script>
+var vid = document.getElementById("myVideo");
+window.addEventListener('scroll', function() {
+var rect = vid.getBoundingClientRect();
+var isVisible = (rect.top >= 0 && rect.bottom <= window.innerHeight);
+if (isVisible) {
+vid.muted = false;
+vid.play();
+} else {
+vid.pause();
+}
+});
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
